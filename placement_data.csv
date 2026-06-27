@@ -1,0 +1,301 @@
+Student_ID,Branch,Batch,CGPA,Placed,Company,Sector,Salary_LPA,Location,Offers,Skills,Internship,Backlogs,Gender
+STU0001,EEE,2023,7.99,Yes,Zoho,Product,6.56,Pune,3,"React, Data Analysis, C++, Node.js",No,1,Male
+STU0002,ECE,2024,6.72,Yes,Tech Mahindra,IT Services,4.59,Delhi,3,"SQL, ML, Java",No,0,Female
+STU0003,EEE,2023,8.56,Yes,KPMG,Consulting,6.01,Pune,2,"Data Analysis, React",Yes,1,Female
+STU0004,IT,2023,7.92,Yes,IBM,Technology,6.78,Pune,3,"C++, ML, Python, SQL",No,2,Male
+STU0005,EEE,2023,7.1,Yes,Accenture,Consulting,5.94,Chennai,2,"Data Analysis, SQL, Node.js, React",No,1,Male
+STU0006,ECE,2022,8.56,Yes,Cognizant,IT Services,3.46,Mumbai,1,"React, SQL, Java",Yes,0,Female
+STU0007,ME,2022,7.41,Yes,Zoho,Product,7.18,Chennai,1,"ML, SQL, Java",Yes,1,Male
+STU0008,EEE,2023,7.62,Yes,Startup B,Startup,5.47,Chennai,1,"Python, ML, Data Analysis",No,1,Male
+STU0009,CSE,2022,7.64,No,—,—,0.0,—,0,"Java, ML, Node.js, Data Analysis",Yes,1,Male
+STU0010,IT,2024,8.57,No,—,—,0.0,—,0,"Python, ML, Node.js, C++",Yes,1,Female
+STU0011,CSE,2022,7.66,Yes,Tech Mahindra,IT Services,3.67,Chennai,3,"React, Node.js, Java, C++",Yes,0,Female
+STU0012,Civil,2024,7.72,Yes,Freshworks,Product,7.2,Bangalore,2,"SQL, Java, C++, Node.js",Yes,0,Male
+STU0013,CSE,2024,7.46,Yes,Startup B,Startup,5.3,Hyderabad,2,"React, ML",Yes,0,Male
+STU0014,EEE,2024,6.97,Yes,IBM,Technology,7.07,Hyderabad,3,"React, ML",Yes,1,Male
+STU0015,IT,2023,8.31,No,—,—,0.0,—,0,"SQL, Node.js, React",No,0,Female
+STU0016,ME,2024,7.39,Yes,Deloitte,Consulting,6.88,Delhi,2,"Java, Python",No,0,Female
+STU0017,IT,2024,8.33,Yes,Tech Mahindra,IT Services,4.72,Chennai,3,"C++, Python",No,1,Female
+STU0018,ME,2023,7.85,Yes,HCL,IT Services,4.89,Bangalore,1,"C++, React, ML, Java",No,1,Female
+STU0019,ECE,2023,6.67,Yes,KPMG,Consulting,6.03,Hyderabad,2,"React, Java, SQL, C++",No,0,Female
+STU0020,Civil,2023,7.27,Yes,Infosys,IT Services,3.82,Mumbai,2,"React, SQL, Node.js, ML",Yes,0,Male
+STU0021,CSE,2024,6.5,Yes,Capgemini,IT Services,5.46,Delhi,3,"ML, Java, React",No,0,Female
+STU0022,Civil,2023,8.83,Yes,Zoho,Product,7.22,Delhi,3,"Java, C++",No,1,Female
+STU0023,Civil,2023,7.84,No,—,—,0.0,—,0,"React, Data Analysis",Yes,0,Female
+STU0024,CSE,2024,7.1,Yes,KPMG,Consulting,6.45,Bangalore,3,"React, C++",Yes,0,Male
+STU0025,Civil,2023,8.3,Yes,Accenture,Consulting,4.12,Mumbai,2,"Data Analysis, ML, Java",Yes,0,Female
+STU0026,IT,2023,5.57,Yes,Accenture,Consulting,4.63,Chennai,3,"React, Java, C++, Data Analysis",No,0,Male
+STU0027,EEE,2023,7.27,Yes,Deloitte,Consulting,6.31,Pune,2,"Node.js, Data Analysis, ML",No,0,Female
+STU0028,IT,2023,6.08,Yes,Startup B,Startup,5.91,Pune,2,"Java, ML",Yes,1,Male
+STU0029,EEE,2022,6.27,Yes,HCL,IT Services,4.61,Hyderabad,2,"Java, Data Analysis, Python",No,0,Male
+STU0030,Civil,2023,6.99,Yes,Amazon,E-Commerce,9.57,Bangalore,2,"Python, Data Analysis, Java, ML",Yes,0,Female
+STU0031,ECE,2023,7.26,Yes,IBM,Technology,4.71,Mumbai,2,"Python, SQL",No,0,Male
+STU0032,IT,2023,9.0,Yes,Cognizant,IT Services,3.67,Bangalore,1,"ML, React, Python, C++",Yes,0,Male
+STU0033,EEE,2023,6.9,Yes,Flipkart,E-Commerce,7.83,Pune,3,"Python, Data Analysis, C++",Yes,1,Female
+STU0034,IT,2023,7.81,No,—,—,0.0,—,0,"C++, React, Node.js",No,0,Male
+STU0035,Civil,2022,9.19,Yes,Wipro,IT Services,4.5,Hyderabad,2,"Data Analysis, Python, SQL",No,0,Female
+STU0036,Civil,2024,7.9,No,—,—,0.0,—,0,"C++, ML, Data Analysis",Yes,0,Male
+STU0037,CSE,2024,7.5,No,—,—,0.0,—,0,"SQL, C++, Java",Yes,1,Male
+STU0038,ECE,2022,8.25,No,—,—,0.0,—,0,"ML, C++, Python, Java",No,0,Male
+STU0039,ECE,2024,8.94,Yes,Startup B,Startup,4.82,Delhi,2,"Java, SQL",No,0,Female
+STU0040,EEE,2023,7.01,Yes,Accenture,Consulting,5.03,Bangalore,2,"Python, React, Java, SQL",Yes,0,Male
+STU0041,ME,2022,7.68,No,—,—,0.0,—,0,"Python, C++",Yes,0,Male
+STU0042,Civil,2024,5.69,Yes,Startup A,Startup,5.72,Hyderabad,2,"Java, C++, Data Analysis, React",Yes,0,Male
+STU0043,IT,2023,7.12,Yes,Accenture,Consulting,5.87,Bangalore,2,"React, Data Analysis, Node.js, C++",Yes,1,Female
+STU0044,ME,2022,6.55,Yes,Accenture,Consulting,4.34,Bangalore,2,"Data Analysis, Python, SQL, React",Yes,0,Male
+STU0045,EEE,2023,8.47,Yes,Zoho,Product,7.99,Pune,3,"Data Analysis, ML, SQL",Yes,1,Male
+STU0046,IT,2024,5.82,Yes,Startup B,Startup,5.8,Pune,2,"Data Analysis, Python, SQL, Java",Yes,0,Male
+STU0047,ME,2023,6.78,No,—,—,0.0,—,0,"Java, React, Data Analysis",Yes,0,Female
+STU0048,ECE,2024,9.64,Yes,Startup A,Startup,6.16,Bangalore,1,"Node.js, React, ML",Yes,0,Female
+STU0049,ECE,2022,7.32,No,—,—,0.0,—,0,"Java, ML",No,2,Male
+STU0050,ME,2024,6.94,No,—,—,0.0,—,0,"SQL, Java, Python, Node.js",Yes,0,Female
+STU0051,ECE,2022,7.79,Yes,Flipkart,E-Commerce,7.37,Pune,2,"React, C++, Node.js",No,0,Male
+STU0052,CSE,2024,7.03,Yes,Infosys,IT Services,5.11,Bangalore,1,"React, Python",No,0,Male
+STU0053,ECE,2022,7.92,No,—,—,0.0,—,0,"Node.js, Java, React, C++",Yes,0,Female
+STU0054,EEE,2023,7.57,Yes,Startup B,Startup,4.7,Hyderabad,3,"Data Analysis, React, ML",Yes,0,Female
+STU0055,Civil,2023,7.75,Yes,Capgemini,IT Services,5.35,Bangalore,3,"React, Node.js, Java, SQL",Yes,0,Male
+STU0056,IT,2024,7.53,Yes,HCL,IT Services,5.02,Delhi,3,"React, Node.js, SQL, C++",No,2,Male
+STU0057,ECE,2022,7.66,Yes,Tech Mahindra,IT Services,3.97,Hyderabad,3,"React, Python, ML, Java",Yes,1,Male
+STU0058,Civil,2023,7.2,No,—,—,0.0,—,0,"C++, SQL, React, Data Analysis",Yes,0,Male
+STU0059,ECE,2024,7.92,Yes,Accenture,Consulting,5.15,Bangalore,3,"Java, ML, C++, SQL",Yes,0,Male
+STU0060,Civil,2023,7.15,Yes,Cognizant,IT Services,3.55,Chennai,3,"Java, Node.js, C++, SQL",Yes,0,Female
+STU0061,EEE,2022,6.41,Yes,Infosys,IT Services,4.02,Hyderabad,2,"React, ML",Yes,1,Male
+STU0062,Civil,2023,7.74,Yes,Infosys,IT Services,5.27,Pune,3,"C++, ML, Node.js",No,0,Male
+STU0063,IT,2022,5.85,Yes,Wipro,IT Services,3.47,Chennai,2,"Python, React",Yes,0,Male
+STU0064,ME,2024,7.94,No,—,—,0.0,—,0,"Node.js, React",No,0,Male
+STU0065,EEE,2024,7.13,Yes,Cognizant,IT Services,3.83,Mumbai,2,"SQL, Java, C++, Python",Yes,0,Male
+STU0066,EEE,2022,7.36,Yes,Startup A,Startup,4.87,Hyderabad,1,"Data Analysis, C++, Java",Yes,0,Female
+STU0067,Civil,2024,9.74,Yes,IBM,Technology,5.88,Chennai,1,"React, C++, Java",Yes,0,Male
+STU0068,CSE,2022,6.38,Yes,Zoho,Product,7.85,Mumbai,1,"C++, ML, React",Yes,1,Female
+STU0069,CSE,2022,8.67,Yes,Deloitte,Consulting,7.71,Chennai,3,"C++, Java, Node.js",Yes,0,Male
+STU0070,ECE,2024,8.63,No,—,—,0.0,—,0,"C++, Node.js, Data Analysis",No,0,Male
+STU0071,ECE,2024,7.77,No,—,—,0.0,—,0,"Node.js, Python, SQL",No,0,Female
+STU0072,ECE,2024,7.18,No,—,—,0.0,—,0,"Node.js, C++, Java",Yes,0,Male
+STU0073,CSE,2024,8.89,Yes,Flipkart,E-Commerce,8.85,Chennai,3,"React, Python, C++, Data Analysis",Yes,0,Female
+STU0074,CSE,2024,6.98,Yes,IBM,Technology,6.85,Hyderabad,1,"Node.js, Python, Data Analysis",Yes,0,Female
+STU0075,IT,2023,6.6,No,—,—,0.0,—,0,"Python, React",No,0,Female
+STU0076,CSE,2022,8.15,Yes,Cognizant,IT Services,3.98,Chennai,1,"Python, Java, Data Analysis",Yes,1,Male
+STU0077,EEE,2024,8.3,Yes,Tech Mahindra,IT Services,4.25,Bangalore,2,"SQL, Python, Data Analysis",No,0,Female
+STU0078,ME,2024,7.4,Yes,Startup B,Startup,4.43,Hyderabad,2,"ML, Java, Data Analysis, C++",Yes,1,Female
+STU0079,ME,2023,7.22,No,—,—,0.0,—,0,"C++, ML",No,0,Female
+STU0080,ECE,2023,7.98,Yes,HCL,IT Services,5.05,Pune,1,"Data Analysis, Node.js",No,0,Female
+STU0081,EEE,2023,5.99,No,—,—,0.0,—,0,"C++, React, Node.js, SQL",No,1,Male
+STU0082,Civil,2024,7.49,Yes,Deloitte,Consulting,7.24,Bangalore,1,"Data Analysis, SQL",No,0,Male
+STU0083,Civil,2024,6.25,Yes,Deloitte,Consulting,6.05,Bangalore,1,"Python, React, Java, Node.js",Yes,0,Female
+STU0084,CSE,2022,6.42,Yes,KPMG,Consulting,5.88,Bangalore,1,"Python, React",Yes,0,Female
+STU0085,Civil,2022,7.3,Yes,Deloitte,Consulting,5.17,Pune,3,"SQL, React, Data Analysis, ML",Yes,1,Male
+STU0086,ECE,2023,6.86,No,—,—,0.0,—,0,"Data Analysis, SQL",Yes,0,Female
+STU0087,ME,2024,7.99,Yes,Wipro,IT Services,3.41,Chennai,3,"Data Analysis, Node.js, Python",No,0,Male
+STU0088,IT,2022,6.51,Yes,Amazon,E-Commerce,8.62,Chennai,3,"ML, Python",No,1,Female
+STU0089,Civil,2024,7.36,Yes,Infosys,IT Services,5.18,Bangalore,1,"Python, SQL",Yes,0,Female
+STU0090,ME,2022,6.44,No,—,—,0.0,—,0,"SQL, Node.js",Yes,0,Female
+STU0091,ECE,2024,6.83,Yes,IBM,Technology,6.69,Chennai,1,"Data Analysis, C++",Yes,0,Female
+STU0092,ME,2022,7.77,Yes,Amazon,E-Commerce,11.11,Pune,3,"Python, React, Node.js, C++",Yes,0,Male
+STU0093,ME,2022,8.43,Yes,Infosys,IT Services,4.51,Chennai,3,"Python, Data Analysis, ML",No,0,Female
+STU0094,ME,2022,6.35,Yes,Accenture,Consulting,4.52,Delhi,3,"ML, C++, Python",Yes,0,Female
+STU0095,Civil,2022,6.87,No,—,—,0.0,—,0,"Java, C++, React, SQL",Yes,1,Female
+STU0096,IT,2023,7.63,Yes,Tech Mahindra,IT Services,4.17,Chennai,3,"Python, React, Data Analysis, Java",Yes,0,Male
+STU0097,ME,2024,7.75,Yes,Amazon,E-Commerce,11.7,Bangalore,1,"Data Analysis, SQL, Python",No,0,Female
+STU0098,EEE,2023,7.03,Yes,Deloitte,Consulting,6.62,Hyderabad,3,"Python, Node.js, C++, ML",Yes,0,Female
+STU0099,ME,2024,6.1,Yes,HCL,IT Services,4.14,Mumbai,2,"Java, ML, Node.js, Data Analysis",Yes,0,Female
+STU0100,CSE,2022,8.03,Yes,Startup A,Startup,4.58,Mumbai,1,"C++, Data Analysis, Python, SQL",Yes,0,Female
+STU0101,ECE,2023,7.53,No,—,—,0.0,—,0,"Python, Node.js",Yes,0,Male
+STU0102,CSE,2022,10.0,Yes,HCL,IT Services,4.94,Mumbai,3,"ML, Python, Node.js, SQL",Yes,0,Male
+STU0103,ME,2024,7.29,Yes,HCL,IT Services,4.49,Pune,2,"Java, React, ML",Yes,0,Female
+STU0104,IT,2023,6.81,No,—,—,0.0,—,0,"Python, ML, Node.js",Yes,0,Male
+STU0105,ME,2022,7.79,Yes,Accenture,Consulting,5.94,Pune,2,"SQL, Node.js, C++, Python",Yes,0,Male
+STU0106,ME,2024,8.66,Yes,Infosys,IT Services,4.08,Chennai,3,"Node.js, React",Yes,2,Female
+STU0107,ME,2023,7.97,No,—,—,0.0,—,0,"React, ML",No,0,Male
+STU0108,EEE,2024,6.45,Yes,TCS,IT Services,4.8,Delhi,3,"Python, React",No,0,Male
+STU0109,ME,2023,7.58,Yes,IBM,Technology,5.56,Pune,2,"ML, Data Analysis",Yes,0,Male
+STU0110,Civil,2023,8.26,Yes,TCS,IT Services,4.93,Hyderabad,3,"C++, Java, Node.js, Python",No,1,Male
+STU0111,IT,2023,8.57,Yes,Tech Mahindra,IT Services,4.35,Delhi,3,"Python, Data Analysis",No,0,Female
+STU0112,IT,2024,5.98,Yes,Amazon,E-Commerce,9.53,Bangalore,1,"React, Data Analysis, ML, Node.js",No,0,Female
+STU0113,ECE,2024,8.56,No,—,—,0.0,—,0,"SQL, ML",Yes,1,Female
+STU0114,ME,2023,8.79,Yes,KPMG,Consulting,6.19,Chennai,2,"Java, Data Analysis",No,1,Male
+STU0115,CSE,2022,7.51,Yes,Freshworks,Product,8.14,Bangalore,2,"Node.js, C++, Python",Yes,1,Male
+STU0116,ME,2022,8.62,No,—,—,0.0,—,0,"ML, Java, React, SQL",Yes,1,Male
+STU0117,Civil,2024,7.33,No,—,—,0.0,—,0,"ML, C++, Java",Yes,0,Female
+STU0118,ME,2022,6.88,Yes,KPMG,Consulting,6.33,Bangalore,1,"Node.js, ML, React, SQL",No,2,Female
+STU0119,CSE,2024,8.39,Yes,Accenture,Consulting,4.71,Hyderabad,1,"SQL, Data Analysis",Yes,1,Male
+STU0120,EEE,2022,7.26,No,—,—,0.0,—,0,"Data Analysis, Node.js",Yes,0,Male
+STU0121,Civil,2022,7.12,Yes,Tech Mahindra,IT Services,4.67,Mumbai,3,"Node.js, React, Python, Java",No,0,Female
+STU0122,ME,2023,7.14,No,—,—,0.0,—,0,"React, C++",Yes,0,Male
+STU0123,Civil,2024,7.08,Yes,Cognizant,IT Services,4.16,Bangalore,3,"C++, Python, React, Data Analysis",Yes,0,Male
+STU0124,Civil,2022,10.0,No,—,—,0.0,—,0,"Data Analysis, SQL, React, Python",Yes,1,Male
+STU0125,ECE,2022,8.01,Yes,Startup A,Startup,5.63,Chennai,2,"SQL, ML",No,0,Female
+STU0126,EEE,2022,7.91,Yes,Infosys,IT Services,4.9,Chennai,2,"ML, React, Node.js, Java",Yes,2,Female
+STU0127,ME,2022,5.83,Yes,Startup B,Startup,5.59,Mumbai,3,"Python, SQL",Yes,0,Male
+STU0128,CSE,2022,6.67,Yes,IBM,Technology,6.26,Pune,3,"React, Python, Node.js, ML",No,0,Female
+STU0129,EEE,2023,6.89,Yes,IBM,Technology,5.13,Mumbai,1,"Node.js, ML, Java",Yes,0,Male
+STU0130,ME,2022,7.11,Yes,Accenture,Consulting,4.29,Pune,2,"Node.js, Data Analysis",No,0,Female
+STU0131,ECE,2022,6.78,Yes,IBM,Technology,6.01,Hyderabad,1,"Node.js, Python",Yes,0,Female
+STU0132,ECE,2022,6.57,Yes,TCS,IT Services,4.19,Pune,3,"C++, ML",No,0,Female
+STU0133,IT,2022,7.33,Yes,Startup A,Startup,5.32,Bangalore,3,"C++, React, ML",No,0,Female
+STU0134,ME,2023,8.35,Yes,Flipkart,E-Commerce,8.95,Hyderabad,1,"ML, Python",No,0,Male
+STU0135,ECE,2023,9.15,Yes,Deloitte,Consulting,5.15,Pune,1,"C++, Java, React",Yes,0,Male
+STU0136,EEE,2023,8.31,Yes,KPMG,Consulting,7.07,Pune,3,"Java, SQL, Python",Yes,1,Male
+STU0137,ME,2023,7.59,No,—,—,0.0,—,0,"Python, Node.js, Java, C++",Yes,0,Female
+STU0138,CSE,2024,8.04,Yes,KPMG,Consulting,6.33,Chennai,3,"React, SQL, Data Analysis, Java",Yes,0,Female
+STU0139,ME,2023,8.62,Yes,Wipro,IT Services,3.95,Chennai,1,"C++, Data Analysis, Java, Node.js",Yes,0,Male
+STU0140,ECE,2023,7.14,No,—,—,0.0,—,0,"Java, Node.js, Data Analysis",Yes,1,Female
+STU0141,IT,2023,7.72,No,—,—,0.0,—,0,"Java, SQL, ML, Python",Yes,0,Male
+STU0142,ECE,2023,6.49,Yes,Freshworks,Product,8.74,Bangalore,3,"Data Analysis, Python, C++",Yes,0,Female
+STU0143,ECE,2022,9.21,Yes,Zoho,Product,6.06,Delhi,3,"ML, Node.js, React",No,0,Male
+STU0144,Civil,2024,8.72,Yes,Infosys,IT Services,4.01,Pune,2,"Python, Node.js, Java, React",Yes,0,Female
+STU0145,Civil,2024,7.66,Yes,Accenture,Consulting,4.81,Hyderabad,1,"React, SQL, Java, Data Analysis",Yes,0,Male
+STU0146,EEE,2023,7.42,Yes,Infosys,IT Services,4.49,Hyderabad,1,"SQL, Node.js",Yes,0,Female
+STU0147,IT,2023,6.01,Yes,Tech Mahindra,IT Services,3.54,Bangalore,1,"React, SQL, Data Analysis",Yes,1,Male
+STU0148,ECE,2023,8.47,Yes,Tech Mahindra,IT Services,3.72,Pune,1,"SQL, Data Analysis, ML",No,2,Female
+STU0149,ECE,2023,6.46,No,—,—,0.0,—,0,"C++, Node.js",Yes,1,Female
+STU0150,IT,2023,7.41,No,—,—,0.0,—,0,"Node.js, ML, React, Java",Yes,0,Male
+STU0151,ME,2024,7.53,Yes,Deloitte,Consulting,7.62,Bangalore,3,"SQL, Data Analysis, Python",No,0,Male
+STU0152,IT,2024,6.0,Yes,Startup A,Startup,4.47,Bangalore,1,"SQL, C++, ML",No,1,Male
+STU0153,EEE,2023,8.05,Yes,Amazon,E-Commerce,8.3,Delhi,1,"Node.js, C++",No,1,Male
+STU0154,ME,2022,7.57,Yes,Cognizant,IT Services,3.73,Mumbai,1,"Python, Data Analysis, Java, SQL",No,0,Male
+STU0155,IT,2023,9.56,Yes,KPMG,Consulting,7.05,Hyderabad,2,"C++, React, Node.js, Python",Yes,0,Male
+STU0156,ME,2022,7.09,Yes,Accenture,Consulting,5.25,Delhi,3,"React, Data Analysis",Yes,0,Male
+STU0157,ECE,2024,7.28,Yes,Tech Mahindra,IT Services,3.99,Delhi,3,"React, SQL, ML, Python",No,1,Female
+STU0158,Civil,2024,7.62,Yes,HCL,IT Services,4.84,Delhi,3,"Data Analysis, React",No,0,Female
+STU0159,IT,2024,6.94,No,—,—,0.0,—,0,"React, Data Analysis, Python",No,0,Female
+STU0160,Civil,2024,8.18,Yes,IBM,Technology,6.7,Chennai,1,"SQL, Data Analysis",Yes,1,Male
+STU0161,Civil,2024,6.4,Yes,Deloitte,Consulting,6.76,Delhi,2,"Java, Node.js, Data Analysis, React",Yes,0,Female
+STU0162,IT,2022,8.29,Yes,Infosys,IT Services,5.39,Mumbai,1,"Java, Python",No,0,Male
+STU0163,Civil,2022,6.08,Yes,Capgemini,IT Services,4.49,Bangalore,1,"ML, React",No,0,Male
+STU0164,EEE,2023,9.05,Yes,Amazon,E-Commerce,11.66,Chennai,3,"C++, Node.js",No,2,Female
+STU0165,CSE,2024,9.38,Yes,Startup B,Startup,5.75,Pune,1,"ML, Java",Yes,1,Female
+STU0166,ECE,2024,8.02,Yes,IBM,Technology,4.84,Bangalore,1,"C++, Node.js, SQL, Data Analysis",Yes,0,Female
+STU0167,IT,2022,8.02,Yes,Freshworks,Product,8.13,Bangalore,1,"Java, C++",Yes,0,Male
+STU0168,IT,2023,7.97,Yes,Deloitte,Consulting,6.21,Hyderabad,1,"C++, Node.js",Yes,0,Male
+STU0169,ME,2023,6.96,Yes,Cognizant,IT Services,4.26,Pune,1,"Java, Data Analysis",Yes,1,Male
+STU0170,ME,2022,6.75,No,—,—,0.0,—,0,"Data Analysis, Node.js, C++, Java",Yes,0,Female
+STU0171,IT,2023,8.79,Yes,Capgemini,IT Services,5.55,Mumbai,2,"Data Analysis, C++, Python",No,0,Male
+STU0172,EEE,2022,7.29,Yes,Flipkart,E-Commerce,7.34,Chennai,2,"React, Java, Node.js, Data Analysis",Yes,0,Male
+STU0173,Civil,2022,7.6,Yes,Wipro,IT Services,4.43,Pune,1,"React, Node.js",Yes,1,Male
+STU0174,ECE,2022,9.49,No,—,—,0.0,—,0,"Java, React",Yes,0,Female
+STU0175,Civil,2024,5.83,No,—,—,0.0,—,0,"Python, Node.js, Data Analysis, Java",No,0,Female
+STU0176,ME,2024,7.29,Yes,HCL,IT Services,4.37,Hyderabad,2,"Java, ML, Python, C++",Yes,1,Male
+STU0177,ME,2024,6.31,No,—,—,0.0,—,0,"Java, SQL, Data Analysis, C++",No,0,Male
+STU0178,ME,2024,8.22,Yes,Capgemini,IT Services,4.66,Mumbai,3,"SQL, Python",No,0,Female
+STU0179,EEE,2022,7.83,Yes,Wipro,IT Services,3.49,Mumbai,1,"C++, Java",Yes,1,Male
+STU0180,ECE,2023,6.26,Yes,Flipkart,E-Commerce,8.6,Bangalore,1,"React, C++, Java",No,1,Male
+STU0181,CSE,2023,6.53,Yes,Accenture,Consulting,5.49,Mumbai,2,"React, SQL",No,0,Female
+STU0182,CSE,2023,7.6,Yes,HCL,IT Services,4.33,Bangalore,3,"Python, C++, Data Analysis, Java",No,0,Male
+STU0183,CSE,2023,6.18,Yes,IBM,Technology,5.52,Delhi,1,"Python, Java",No,0,Female
+STU0184,CSE,2023,8.31,No,—,—,0.0,—,0,"Python, Java, Node.js, ML",Yes,0,Male
+STU0185,Civil,2022,5.05,No,—,—,0.0,—,0,"React, C++",Yes,0,Male
+STU0186,IT,2023,7.28,Yes,IBM,Technology,4.74,Bangalore,1,"C++, SQL, ML, Java",No,0,Female
+STU0187,IT,2023,9.11,Yes,IBM,Technology,6.64,Delhi,1,"React, SQL, Python, ML",No,0,Female
+STU0188,ME,2023,5.04,No,—,—,0.0,—,0,"Node.js, ML, Java",Yes,0,Female
+STU0189,Civil,2024,8.86,Yes,Cognizant,IT Services,4.87,Mumbai,1,"C++, Data Analysis, Node.js, Java",Yes,0,Female
+STU0190,ECE,2024,7.83,Yes,Tech Mahindra,IT Services,4.44,Mumbai,1,"C++, ML, Java",No,3,Male
+STU0191,Civil,2023,9.31,Yes,Wipro,IT Services,3.3,Pune,3,"ML, React",Yes,0,Female
+STU0192,EEE,2022,6.39,No,—,—,0.0,—,0,"React, SQL, Data Analysis",Yes,0,Female
+STU0193,Civil,2024,6.93,Yes,Startup A,Startup,4.81,Chennai,1,"Data Analysis, React",No,0,Male
+STU0194,ECE,2022,5.83,Yes,Capgemini,IT Services,5.13,Mumbai,1,"Node.js, Python, Java",Yes,2,Female
+STU0195,ME,2024,6.61,Yes,Flipkart,E-Commerce,6.36,Pune,3,"C++, Data Analysis, ML, Node.js",Yes,0,Female
+STU0196,Civil,2024,7.19,Yes,Cognizant,IT Services,4.1,Chennai,2,"React, Python, Node.js",No,0,Female
+STU0197,IT,2023,7.91,Yes,TCS,IT Services,4.17,Hyderabad,2,"ML, Python, SQL",Yes,1,Male
+STU0198,ME,2022,7.13,No,—,—,0.0,—,0,"Java, React, C++",Yes,0,Female
+STU0199,ME,2024,7.29,Yes,Startup A,Startup,6.15,Mumbai,1,"Python, Java, C++",No,0,Male
+STU0200,ME,2022,5.81,Yes,TCS,IT Services,3.97,Delhi,3,"ML, Data Analysis",Yes,0,Male
+STU0201,EEE,2022,7.52,Yes,Startup A,Startup,6.0,Chennai,3,"Data Analysis, Java, React, Python",Yes,0,Male
+STU0202,Civil,2022,7.44,No,—,—,0.0,—,0,"Python, React",Yes,0,Female
+STU0203,IT,2022,5.42,No,—,—,0.0,—,0,"Java, Python, React",Yes,0,Male
+STU0204,EEE,2024,8.16,Yes,Flipkart,E-Commerce,8.6,Mumbai,1,"ML, Java, SQL, Data Analysis",Yes,0,Female
+STU0205,IT,2024,6.88,Yes,Startup A,Startup,5.3,Pune,2,"Data Analysis, SQL",Yes,0,Male
+STU0206,CSE,2022,7.93,No,—,—,0.0,—,0,"React, Node.js, Python",No,2,Male
+STU0207,Civil,2024,6.94,Yes,Freshworks,Product,7.47,Chennai,1,"Python, Node.js, Java",Yes,0,Female
+STU0208,CSE,2023,8.62,Yes,Cognizant,IT Services,5.0,Hyderabad,2,"ML, Java",Yes,1,Female
+STU0209,Civil,2023,7.98,Yes,Startup A,Startup,5.31,Delhi,3,"ML, Node.js, SQL, C++",Yes,0,Male
+STU0210,IT,2022,7.96,Yes,Tech Mahindra,IT Services,4.21,Delhi,2,"Node.js, React",No,1,Male
+STU0211,CSE,2023,6.27,Yes,Wipro,IT Services,4.19,Delhi,3,"React, Java, Python",Yes,1,Female
+STU0212,CSE,2022,7.79,No,—,—,0.0,—,0,"Node.js, C++, Python, ML",Yes,1,Female
+STU0213,Civil,2023,7.93,Yes,Tech Mahindra,IT Services,3.79,Mumbai,3,"Data Analysis, Java, Python",Yes,1,Female
+STU0214,Civil,2023,6.45,Yes,Startup B,Startup,6.0,Mumbai,3,"C++, React",Yes,0,Male
+STU0215,IT,2023,7.9,Yes,Zoho,Product,7.03,Mumbai,3,"Python, Data Analysis",No,0,Male
+STU0216,IT,2024,6.93,Yes,Amazon,E-Commerce,8.2,Mumbai,1,"Node.js, Data Analysis, C++, Java",Yes,1,Female
+STU0217,ME,2024,8.35,Yes,Flipkart,E-Commerce,7.88,Bangalore,3,"Java, Data Analysis",Yes,1,Female
+STU0218,EEE,2024,8.34,Yes,IBM,Technology,5.96,Chennai,3,"Java, ML, C++",Yes,0,Male
+STU0219,Civil,2024,8.78,Yes,Infosys,IT Services,5.08,Mumbai,1,"SQL, React, Data Analysis",Yes,0,Female
+STU0220,ME,2022,7.71,Yes,Wipro,IT Services,4.15,Mumbai,2,"React, ML, Java, C++",Yes,0,Female
+STU0221,ME,2024,8.0,Yes,Startup A,Startup,5.19,Delhi,2,"C++, ML, SQL, React",Yes,2,Female
+STU0222,ECE,2023,7.75,Yes,HCL,IT Services,3.63,Mumbai,1,"Node.js, Data Analysis",No,0,Female
+STU0223,EEE,2023,7.44,Yes,Startup A,Startup,4.82,Hyderabad,3,"Node.js, Data Analysis",Yes,0,Male
+STU0224,IT,2024,7.43,Yes,Flipkart,E-Commerce,6.55,Mumbai,1,"ML, Node.js, React, SQL",No,0,Male
+STU0225,CSE,2022,7.96,No,—,—,0.0,—,0,"C++, Data Analysis, React",No,1,Female
+STU0226,IT,2022,9.42,Yes,Accenture,Consulting,6.13,Chennai,2,"Java, React",Yes,1,Female
+STU0227,IT,2022,7.5,No,—,—,0.0,—,0,"Python, Java, React",Yes,0,Female
+STU0228,EEE,2023,7.53,Yes,Startup A,Startup,4.67,Mumbai,1,"Java, Data Analysis, React",Yes,0,Male
+STU0229,CSE,2022,7.23,No,—,—,0.0,—,0,"Python, Node.js, Data Analysis, Java",Yes,0,Male
+STU0230,EEE,2022,7.76,Yes,TCS,IT Services,4.57,Pune,1,"React, Python, Data Analysis",No,0,Male
+STU0231,Civil,2024,5.0,No,—,—,0.0,—,0,"Data Analysis, Python, Node.js, SQL",No,0,Male
+STU0232,Civil,2022,8.63,Yes,Tech Mahindra,IT Services,4.41,Mumbai,3,"Python, ML, SQL",Yes,0,Male
+STU0233,ME,2023,6.94,Yes,Capgemini,IT Services,4.44,Delhi,2,"ML, Node.js, Java, Python",Yes,0,Male
+STU0234,ME,2024,6.57,Yes,Infosys,IT Services,5.16,Mumbai,1,"C++, SQL, ML",Yes,0,Male
+STU0235,Civil,2024,5.6,Yes,Zoho,Product,7.81,Hyderabad,2,"React, Java, ML, C++",Yes,2,Female
+STU0236,ECE,2024,6.58,No,—,—,0.0,—,0,"React, ML, Java, SQL",No,0,Female
+STU0237,CSE,2022,6.56,Yes,IBM,Technology,4.98,Hyderabad,3,"SQL, C++, Node.js",Yes,0,Female
+STU0238,ECE,2022,6.83,Yes,Infosys,IT Services,4.84,Mumbai,2,"ML, Java",Yes,0,Female
+STU0239,IT,2022,7.01,Yes,Amazon,E-Commerce,9.28,Mumbai,3,"Node.js, React",Yes,1,Female
+STU0240,Civil,2022,5.92,Yes,KPMG,Consulting,6.75,Delhi,2,"C++, Node.js, Data Analysis, Java",Yes,0,Male
+STU0241,ME,2024,9.43,Yes,Freshworks,Product,7.31,Mumbai,1,"Node.js, Data Analysis, ML, React",Yes,0,Female
+STU0242,IT,2023,6.6,Yes,Amazon,E-Commerce,9.79,Bangalore,2,"C++, SQL, ML",No,0,Female
+STU0243,IT,2024,6.48,Yes,Accenture,Consulting,6.13,Mumbai,1,"Java, Node.js",Yes,0,Male
+STU0244,IT,2022,6.97,Yes,IBM,Technology,4.99,Mumbai,1,"SQL, C++",No,0,Male
+STU0245,ECE,2022,8.27,Yes,Tech Mahindra,IT Services,3.62,Pune,1,"SQL, Node.js",Yes,0,Female
+STU0246,EEE,2024,7.73,Yes,Capgemini,IT Services,5.05,Delhi,3,"Java, C++, Node.js",No,0,Female
+STU0247,EEE,2024,6.87,Yes,HCL,IT Services,4.94,Hyderabad,3,"SQL, React",No,1,Male
+STU0248,EEE,2024,7.26,Yes,Accenture,Consulting,6.08,Chennai,1,"SQL, React, Java, C++",No,1,Male
+STU0249,Civil,2023,7.5,No,—,—,0.0,—,0,"Java, Node.js, React, Python",No,0,Male
+STU0250,ME,2022,8.21,Yes,Freshworks,Product,8.17,Mumbai,3,"ML, C++, React, Node.js",Yes,1,Female
+STU0251,CSE,2023,6.09,Yes,Cognizant,IT Services,3.67,Bangalore,3,"Node.js, Java, Data Analysis, Python",Yes,0,Male
+STU0252,ME,2024,7.32,No,—,—,0.0,—,0,"Java, React",Yes,0,Male
+STU0253,ME,2023,7.01,Yes,IBM,Technology,6.08,Chennai,1,"Java, Data Analysis",Yes,0,Male
+STU0254,CSE,2022,6.47,Yes,Accenture,Consulting,4.31,Delhi,3,"React, ML, Data Analysis, C++",Yes,1,Female
+STU0255,ECE,2023,8.49,Yes,Accenture,Consulting,4.25,Pune,1,"SQL, Node.js, C++, React",Yes,0,Female
+STU0256,EEE,2024,6.76,Yes,Infosys,IT Services,4.26,Chennai,1,"C++, ML, Node.js",Yes,0,Female
+STU0257,Civil,2022,8.89,Yes,HCL,IT Services,4.75,Pune,2,"Node.js, SQL, ML",No,1,Male
+STU0258,IT,2024,7.49,No,—,—,0.0,—,0,"Data Analysis, Node.js, ML",No,1,Male
+STU0259,Civil,2024,7.89,Yes,Cognizant,IT Services,3.61,Chennai,2,"Python, Data Analysis, Node.js",Yes,0,Female
+STU0260,CSE,2023,7.48,No,—,—,0.0,—,0,"Java, React, SQL, C++",No,0,Male
+STU0261,Civil,2023,8.48,Yes,Startup A,Startup,4.29,Chennai,2,"ML, Java",Yes,0,Female
+STU0262,ECE,2023,7.2,No,—,—,0.0,—,0,"React, SQL, C++, Java",Yes,1,Male
+STU0263,IT,2023,6.21,Yes,Freshworks,Product,6.46,Chennai,1,"SQL, C++, Node.js, Java",No,0,Male
+STU0264,ME,2024,7.54,Yes,Infosys,IT Services,5.14,Hyderabad,1,"Java, Data Analysis, C++",No,0,Male
+STU0265,CSE,2024,8.15,Yes,Tech Mahindra,IT Services,4.79,Hyderabad,2,"C++, Data Analysis, React",No,0,Male
+STU0266,ME,2024,8.04,Yes,Flipkart,E-Commerce,6.68,Mumbai,1,"Java, SQL, Node.js",Yes,0,Male
+STU0267,EEE,2022,6.0,No,—,—,0.0,—,0,"ML, Data Analysis",Yes,1,Male
+STU0268,Civil,2024,7.89,No,—,—,0.0,—,0,"C++, Data Analysis",No,0,Female
+STU0269,ME,2024,7.15,Yes,Cognizant,IT Services,4.51,Chennai,2,"C++, ML, Python",Yes,0,Female
+STU0270,IT,2024,5.65,Yes,IBM,Technology,5.41,Delhi,1,"Node.js, SQL, Data Analysis, Python",No,0,Female
+STU0271,Civil,2023,6.64,Yes,TCS,IT Services,4.42,Mumbai,2,"Java, Node.js",Yes,0,Female
+STU0272,CSE,2023,7.86,Yes,Zoho,Product,7.37,Delhi,1,"Data Analysis, Node.js, Java",Yes,0,Male
+STU0273,CSE,2023,6.71,Yes,TCS,IT Services,4.31,Mumbai,3,"Node.js, Python, Java",No,0,Male
+STU0274,Civil,2023,7.99,Yes,Zoho,Product,6.12,Pune,1,"React, C++, Python, SQL",Yes,2,Male
+STU0275,EEE,2022,8.54,Yes,Freshworks,Product,6.25,Mumbai,1,"Node.js, Data Analysis",No,0,Female
+STU0276,IT,2022,7.45,No,—,—,0.0,—,0,"ML, SQL, C++",Yes,1,Female
+STU0277,CSE,2022,6.56,No,—,—,0.0,—,0,"Python, Data Analysis, React",Yes,1,Female
+STU0278,ME,2023,8.63,Yes,Accenture,Consulting,6.11,Delhi,3,"Java, C++, Data Analysis, Python",Yes,0,Male
+STU0279,ME,2024,6.4,No,—,—,0.0,—,0,"Data Analysis, C++, ML, React",No,0,Male
+STU0280,CSE,2024,9.3,Yes,Cognizant,IT Services,4.51,Mumbai,3,"Java, C++",Yes,0,Male
+STU0281,EEE,2022,6.67,No,—,—,0.0,—,0,"C++, Python, Node.js",Yes,2,Male
+STU0282,ECE,2024,8.66,Yes,Flipkart,E-Commerce,6.09,Chennai,1,"ML, SQL, React, Data Analysis",No,0,Female
+STU0283,CSE,2022,7.34,Yes,Tech Mahindra,IT Services,3.29,Delhi,1,"Node.js, Python, C++, Java",Yes,0,Male
+STU0284,Civil,2022,6.6,Yes,Freshworks,Product,8.03,Chennai,3,"Data Analysis, Java",No,0,Male
+STU0285,Civil,2024,6.85,Yes,IBM,Technology,5.11,Mumbai,1,"React, SQL",Yes,0,Male
+STU0286,ECE,2022,7.5,No,—,—,0.0,—,0,"Python, SQL, ML, Java",No,0,Male
+STU0287,ECE,2023,8.08,No,—,—,0.0,—,0,"SQL, Python, C++, Node.js",No,0,Male
+STU0288,ME,2022,7.15,No,—,—,0.0,—,0,"Java, Python, Data Analysis",Yes,4,Female
+STU0289,ME,2023,7.44,No,—,—,0.0,—,0,"React, Node.js, C++, SQL",Yes,1,Male
+STU0290,ME,2023,8.04,No,—,—,0.0,—,0,"C++, Python, SQL, Data Analysis",No,2,Female
+STU0291,EEE,2022,8.05,Yes,IBM,Technology,7.12,Chennai,2,"C++, Data Analysis, ML, Python",Yes,1,Female
+STU0292,Civil,2022,6.29,Yes,Wipro,IT Services,3.56,Pune,3,"C++, Java, SQL, React",No,0,Female
+STU0293,ME,2022,7.71,Yes,Infosys,IT Services,5.4,Mumbai,2,"C++, Python",Yes,0,Female
+STU0294,CSE,2022,9.78,No,—,—,0.0,—,0,"Java, Python, Node.js",No,1,Female
+STU0295,ME,2022,7.81,Yes,Startup A,Startup,5.08,Pune,3,"C++, ML, Node.js, Java",No,0,Female
+STU0296,CSE,2024,7.21,No,—,—,0.0,—,0,"Data Analysis, Node.js",No,1,Female
+STU0297,Civil,2022,6.5,Yes,Zoho,Product,5.56,Delhi,2,"Java, Data Analysis, React, Node.js",Yes,0,Female
+STU0298,Civil,2023,6.95,Yes,Deloitte,Consulting,5.26,Hyderabad,3,"React, SQL",No,0,Female
+STU0299,EEE,2023,6.59,Yes,Freshworks,Product,8.36,Hyderabad,2,"Data Analysis, C++, Python",Yes,0,Male
+STU0300,EEE,2023,5.39,No,—,—,0.0,—,0,"Java, C++, Node.js, React",No,1,Male
